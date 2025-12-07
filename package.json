@@ -1,0 +1,31 @@
+{
+  "name": "sams-sdk",
+  "version": "1.0.0",
+  "description": "Unofficial Multi-Language SDK for the SAMS Volleyball Association Management System",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "commit": "cz"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xNycrofox/sams-sdk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xNycrofox/sams-sdk/issues"
+  },
+  "homepage": "https://github.com/xNycrofox/sams-sdk#readme",
+  "devDependencies": {
+    "commitizen": "^4.3.1",
+    "cz-conventional-changelog": "^3.3.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
